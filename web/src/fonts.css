@@ -1,0 +1,4 @@
+@font-face{font-family:'Inter Variable';font-weight:100 900;src:url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?inline') format('woff2')}
+@font-face{font-family:'Inter Variable';font-weight:100 900;src:url('./embed/inter-rupee.woff2?inline') format('woff2');unicode-range:U+20B9}
+@font-face{font-family:'JetBrains Mono Variable';font-weight:100 800;src:url('@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2?inline') format('woff2')}
+@font-face{font-family:'JetBrains Mono Variable';font-weight:100 800;src:url('./embed/jbm-rupee.woff2?inline') format('woff2');unicode-range:U+20B9}
